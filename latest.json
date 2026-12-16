@@ -1,11 +1,11 @@
 {
-  "version": "0.3.11",
-  "notes": "## Shipments App v0.3.11\n\nReleased on December 13, 2026.",
-  "pub_date": "2026-12-13T11:05:16.113Z",
+  "version": "0.3.12",
+  "notes": "## Shipments App v0.3.12\n\nReleased on December 16, 2026.",
+  "pub_date": "2026-12-16T15:46:00.952Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbkxtUnJVbFM5aUo4TUtURWl6VHRPSlZQSW1TTHoxMUhUV3NjajNCVkg5SllaZ25uTE4xMjR4VHpyUlZqRTFNODJJVnR4SU5lNVZWaURSaE84dEpnbk9oNzBWaGh0QUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU5ODk4CWZpbGU6U2hpcG1lbnRzIEFwcF8wLjMuMTFfeDY0LXNldHVwLmV4ZQpUenh5Q0IvRy9QeTJjVUljb3lNeVpLTEpFQ3dYaU51ZkZlVmVkQ0xXQy96QXlTNTFjTlNTT3JUNTNNT0RqN014Y3J1S3ZRd3VnazRyaXhUYU81YklEQT09Cg==",
-      "url": "https://github.com/muhammed-shetaya/shipments-app-v5-public-releases/releases/download/v0.3.11/Shipments.App_0.3.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbkxtUnJVbFM5aUVnQ2Z3NEQ2MU8wUWFGcE9FSVlkR2drMVhqRmQ5VFhMV1pnQVhhS000MGIrSWVwbVdNcVJ6djNDOGJ3NktTTEZQaWJUcFVEWGhWYmovOGJTMjQ3YWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1OTQzCWZpbGU6U2hpcG1lbnRzIEFwcF8wLjMuMTJfeDY0LXNldHVwLmV4ZQp1M3R0bUxHZ2NFbitIdEVzQTlRQXA4Y0Y4VWIvZ1JIbHhidHY1dlBrWjB0ZlZxWFd3QmI3cEE4ZS9LeXZMQXRxUlkzUUxxMjRjL1BLRENmaXdUQzdBdz09Cg==",
+      "url": "https://github.com/muhammed-shetaya/shipments-app-v5-public-releases/releases/download/v0.3.12/Shipments.App_0.3.12_x64-setup.exe"
     }
   }
 }
